@@ -19,7 +19,7 @@
             "open_issues": 506,
             "owner": "feathericons",
             "repo": "feather",
-            "stars": 26047,
+            "stars": 26049,
             "topics": [
               "icons",
               "javascript",
@@ -41,10 +41,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-27T23:28:11Z",
-            "open_issues": 99,
+            "open_issues": 101,
             "owner": "tabler",
             "repo": "tabler-icons",
-            "stars": 22857,
+            "stars": 22873,
             "topics": [
               "bootstrap-icons",
               "components",
@@ -228,11 +228,11 @@
             "id": 6720403,
             "language": "JavaScript",
             "license": "CC0-1.0",
-            "last_commit": "2026-11-24T21:44:29Z",
-            "open_issues": 1049,
+            "last_commit": "2026-11-29T01:03:06Z",
+            "open_issues": 1050,
             "owner": "simple-icons",
             "repo": "simple-icons",
-            "stars": 26290,
+            "stars": 26297,
             "topics": [
               "brand",
               "brand-assets",
@@ -273,7 +273,7 @@
             "open_issues": 35,
             "owner": "edent",
             "repo": "SuperTinyIcons",
-            "stars": 15447,
+            "stars": 15448,
             "topics": [
               "hacktoberfest",
               "logo",
@@ -325,7 +325,7 @@
             "open_issues": 9,
             "owner": "alrra",
             "repo": "browser-logos",
-            "stars": 6039,
+            "stars": 6038,
             "topics": [
               "browser-logos",
               "browsers",
@@ -407,7 +407,7 @@
                 "open_issues": 150,
                 "owner": "rsms",
                 "repo": "inter",
-                "stars": 20123,
+                "stars": 20130,
                 "topics": [
                   "design",
                   "font",
@@ -432,7 +432,7 @@
                 "open_issues": 86,
                 "owner": "IBM",
                 "repo": "plex",
-                "stars": 11809,
+                "stars": 11811,
                 "topics": [
                   "design",
                   "font",
@@ -457,7 +457,7 @@
                 "open_issues": 0,
                 "owner": "mozilla",
                 "repo": "Fira",
-                "stars": 5128,
+                "stars": 5127,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:41.916Z"
@@ -478,7 +478,7 @@
                 "open_issues": 54,
                 "owner": "uswds",
                 "repo": "public-sans",
-                "stars": 4762,
+                "stars": 4760,
                 "topics": [
                   "font",
                   "geometric",
@@ -506,7 +506,7 @@
                 "open_issues": 13,
                 "owner": "iaolo",
                 "repo": "iA-Fonts",
-                "stars": 4208,
+                "stars": 4209,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:41.916Z"
@@ -623,7 +623,7 @@
                 "open_issues": 54,
                 "owner": "uswds",
                 "repo": "public-sans",
-                "stars": 4762,
+                "stars": 4760,
                 "topics": [
                   "font",
                   "geometric",
@@ -700,7 +700,7 @@
                 "open_issues": 22,
                 "owner": "larsenwork",
                 "repo": "Gidole",
-                "stars": 1896,
+                "stars": 1895,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:41.916Z"
@@ -1348,7 +1348,7 @@
                 "open_issues": 19,
                 "owner": "edwardtufte",
                 "repo": "et-book",
-                "stars": 1443,
+                "stars": 1444,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:41.916Z"
@@ -1418,7 +1418,7 @@
                 "open_issues": 22,
                 "owner": "CatharsisFonts",
                 "repo": "Cormorant",
-                "stars": 646,
+                "stars": 645,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:41.916Z"
@@ -1633,7 +1633,7 @@
                 "open_issues": 8,
                 "owner": "productiontype",
                 "repo": "Newsreader",
-                "stars": 271,
+                "stars": 272,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:41.916Z"
@@ -1965,7 +1965,7 @@
                 "open_issues": 167,
                 "owner": "microsoft",
                 "repo": "cascadia-code",
-                "stars": 27977,
+                "stars": 27974,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:41.916Z"
@@ -1986,7 +1986,7 @@
                 "open_issues": 87,
                 "owner": "adobe-fonts",
                 "repo": "source-code-pro",
-                "stars": 20460,
+                "stars": 20461,
                 "topics": [
                   "afdko",
                   "fonts",
@@ -2014,7 +2014,7 @@
                 "open_issues": 153,
                 "owner": "source-foundry",
                 "repo": "Hack",
-                "stars": 17398,
+                "stars": 17400,
                 "topics": [
                   "developer",
                   "developer-tools",
@@ -2043,7 +2043,7 @@
                 "open_issues": 14,
                 "owner": "intel",
                 "repo": "intel-one-mono",
-                "stars": 11005,
+                "stars": 11028,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:41.916Z"
@@ -2064,7 +2064,7 @@
                 "open_issues": 77,
                 "owner": "larsenwork",
                 "repo": "monoid",
-                "stars": 7954,
+                "stars": 7955,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:41.916Z"
@@ -2133,7 +2133,7 @@
                 "open_issues": 44,
                 "owner": "i-tu",
                 "repo": "Hasklig",
-                "stars": 5710,
+                "stars": 5711,
                 "topics": [
                   "afdko",
                   "font",
@@ -2160,7 +2160,7 @@
                 "open_issues": 44,
                 "owner": "i-tu",
                 "repo": "Hasklig",
-                "stars": 5710,
+                "stars": 5711,
                 "topics": [
                   "afdko",
                   "font",
@@ -2208,7 +2208,7 @@
                 "open_issues": 7,
                 "owner": "rubjo",
                 "repo": "victor-mono",
-                "stars": 3836,
+                "stars": 3837,
                 "topics": [
                   "coding-font",
                   "cursive",
@@ -2242,7 +2242,7 @@
                 "open_issues": 14,
                 "owner": "0xType",
                 "repo": "0xProto",
-                "stars": 2981,
+                "stars": 2982,
                 "topics": [
                   "design",
                   "font",
@@ -2268,7 +2268,7 @@
                 "open_issues": 9,
                 "owner": "evilmartians",
                 "repo": "mono",
-                "stars": 2760,
+                "stars": 2761,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:41.916Z"
@@ -2310,7 +2310,7 @@
                 "open_issues": 9,
                 "owner": "mishamyrt",
                 "repo": "Lilex",
-                "stars": 1814,
+                "stars": 1818,
                 "topics": [
                   "font",
                   "ligatures",
@@ -2336,7 +2336,7 @@
                 "open_issues": 24,
                 "owner": "cormullion",
                 "repo": "juliamono",
-                "stars": 1714,
+                "stars": 1715,
                 "topics": [
                   "font",
                   "fonts",
@@ -2364,7 +2364,7 @@
                 "open_issues": 7,
                 "owner": "sayyadirfanali",
                 "repo": "Myna",
-                "stars": 1650,
+                "stars": 1660,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:49:41.916Z"
@@ -2527,7 +2527,7 @@
                 "open_issues": 97,
                 "owner": "be5invis",
                 "repo": "Iosevka",
-                "stars": 23426,
+                "stars": 23423,
                 "topics": [
                   "font",
                   "iosevka",
@@ -2578,7 +2578,7 @@
                 "open_issues": 168,
                 "owner": "alerque",
                 "repo": "libertinus",
-                "stars": 1464,
+                "stars": 1465,
                 "topics": [
                   "font",
                   "math",
@@ -3114,7 +3114,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:31:13.264Z",
+    "last_updated": "2026-11-29T02:38:29.965Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of open resources for web designers",
